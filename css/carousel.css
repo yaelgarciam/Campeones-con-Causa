@@ -1,0 +1,28 @@
+/* Centrar los items en el carrusel */
+.owl-carousel .item {
+  display: flex;
+  justify-content: center;
+}
+
+/* Estilo para los embeds de TikTok */
+.tiktok-embed {
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden; /* Oculta barras de scroll */
+}
+
+/* Ocultar scrollbars sin perder funcionalidad */
+#carrusel-destacados::-webkit-scrollbar {
+  display: none;
+}
+#carrusel-destacados {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Añadir padding arriba y abajo al carrusel */
+#carrusel-destacados {
+  padding-top: 30px; /* Espacio arriba */
+  padding-bottom: 30px; /* Espacio abajo */
+}

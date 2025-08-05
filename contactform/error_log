@@ -1,0 +1,12 @@
+[10-Mar-2025 13:06:18 UTC] PHP Notice:  Undefined index: name in /home/campeone/public_html/contactform/contactform.php on line 4
+[10-Mar-2025 13:06:18 UTC] PHP Notice:  Undefined index: email in /home/campeone/public_html/contactform/contactform.php on line 5
+[10-Mar-2025 13:06:18 UTC] PHP Notice:  Undefined index: subject in /home/campeone/public_html/contactform/contactform.php on line 6
+[10-Mar-2025 13:06:18 UTC] PHP Notice:  Undefined index: message in /home/campeone/public_html/contactform/contactform.php on line 7
+[10-Mar-2025 13:06:21 UTC] PHP Notice:  Undefined index: name in /home/campeone/public_html/contactform/contactform.php on line 4
+[10-Mar-2025 13:06:21 UTC] PHP Notice:  Undefined index: email in /home/campeone/public_html/contactform/contactform.php on line 5
+[10-Mar-2025 13:06:21 UTC] PHP Notice:  Undefined index: subject in /home/campeone/public_html/contactform/contactform.php on line 6
+[10-Mar-2025 13:06:21 UTC] PHP Notice:  Undefined index: message in /home/campeone/public_html/contactform/contactform.php on line 7
+[10-Mar-2025 13:06:23 UTC] PHP Notice:  Undefined index: name in /home/campeone/public_html/contactform/contactform.php on line 4
+[10-Mar-2025 13:06:23 UTC] PHP Notice:  Undefined index: email in /home/campeone/public_html/contactform/contactform.php on line 5
+[10-Mar-2025 13:06:23 UTC] PHP Notice:  Undefined index: subject in /home/campeone/public_html/contactform/contactform.php on line 6
+[10-Mar-2025 13:06:23 UTC] PHP Notice:  Undefined index: message in /home/campeone/public_html/contactform/contactform.php on line 7
